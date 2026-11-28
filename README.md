@@ -1,6 +1,6 @@
-# TopoTrace-AD
 
-TopoTrace-AD diagnoses microservice failures using service metrics and operation-level trace evidence. It estimates operation persistence relative to normal observations, assigns evidence to services through normal call roles, and combines metric and trace evidence within the observed trace support.
+
+It diagnoses microservice failures using service metrics and operation-level trace evidence. It estimates operation persistence relative to normal observations, assigns evidence to services through normal call roles, and combines metric and trace evidence within the observed trace support.
 
 ## Contents
 
